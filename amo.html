@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Регламент — AMO CRM</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Анимации смены страниц */
+        .page {
+            will-change: transform, opacity;
+        }
+
+        .page-enter {
+            transform: translateX(30px) scale(.98);
+            opacity: 0;
+        }
+
+        .page-enter-active {
+            transform: translateX(0) scale(1);
+            opacity: 1;
+            transition: transform .45s cubic-bezier(.2, .9, .3, 1), opacity .35s ease;
+        }
+
+        .page-exit {
+            transform: translateX(0) scale(1);
+            opacity: 1;
+        }
+
+        .page-exit-active {
+            transform: translateX(-20px) scale(.995);
+            opacity: 0;
+            transition: transform .35s ease, opacity .3s ease;
+        }
+
+        /* Внешний вид мини-карт */
+        .nav-card {
+            transition: transform .2s ease, box-shadow .2s ease;
+        }
+
+        .nav-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .nav-card.active {
+            box-shadow: 0 10px 30px rgba(2, 6, 23, .12);
+            transform: translateY(-6px) scale(1.01);
+            border-color: #0284c7;
+        }
+
+        /* Блок контента делает чтение удобнее */
+        .doc-body {
+            max-height: 68vh;
+            overflow: auto;
+            padding-right: .5rem;
+        }
+
+        .doc-body ol {
+            list-style: decimal;
+            padding-left: 1.2rem;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased">
+    <div class=" flex flex-col">
+        <header class="bg-white shadow-sm">
+            <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+                <h1 class="text-2xl font-semibold tracking-tight">Регламент по работе в AMO CRM</h1>
+                <nav class="flex items-center gap-3">
+                    <a href="index.html" id="prevBtn" class="px-3 py-1 rounded-md bg-slate-100 hover:bg-slate-200">Назад</a>
+                    <button id="nextBtn"
+                        class="px-3 py-1 rounded-md bg-sky-600 text-white hover:bg-sky-700">Вперед</button>
+                </nav>
+            </div>
+        </header>
+
+        <main class=" w-full mx-auto px-6 py-8  gap-8">
+
+            <section class="col-span-8 lg:col-span-9">
+                <div class="relative">
+                    <div id="pagesWrap" class="">
+                        <!-- Эта страница — регламент AMO CRM (index 0) -->
+                        <article class="page bg-white p-8 rounded-3xl shadow-lg" data-index="0" id="page-0">
+                            <header class="mb-4">
+                                <h2 class="text-2xl font-bold">Регламент по работе в AMO CRM</h2>
+                                <p class="text-sm text-slate-500 mt-1">Воронка, статусы и правила работы с заявками</p>
+                            </header>
+
+                            <div class="prose max-w-none text-slate-800 ">
+                                <h3>Воронка / Статусы</h3>
+
+                                <p><strong>Получена новая заявка (ПНЗ)</strong><br>
+                                    Менеджер обрабатывает заявку в течение 15 минут. Если ПНЗ висит более 15 минут без
+                                    обработки, руководитель перераспределяет заявку. После обработки менеджер
+                                    присваивает соответствующий статус. Если сделка не закрывается с первого касания —
+                                    обязательно заполняется поле «Причина не покупки сейчас».</p>
+
+                                <h4>Шаблон при первом касании</h4>
+                                <ul>
+                                    <li>Потребность/запрос клиента</li>
+                                    <li>В найме/есть бизнес</li>
+                                    <li>Точка А / Точка Б</li>
+                                    <li>Презентованы тарифы</li>
+                                    <li>Возражения</li>
+                                    <li>Договоренности / следующие шаги</li>
+                                    <li>Предложена наличная оплата</li>
+                                </ul>
+
+                                <h4>Ключевые статусы и правила</h4>
+
+                                <ol>
+                                    <li><strong>Клиент оплатит (КО)</strong><br>
+                                        Менеджер присваивает статус после договоренности об оплате и обязательно
+                                        заполняет «Дата планируемой оплаты». Шаблон первого касания и комментарий о
+                                        договоренностях обязательны. Задача — на следующий день или по дате оплаты.
+                                        Максимальный интервал между задачами — 2 дня.
+                                    </li>
+
+                                    <li><strong>На подписании</strong><br>
+                                        Присваивается после одобренной рассрочки, ушедшей на подписание курьером.
+                                        Обязательна информация о банке и способе подписания. Задача ставится ежедневно
+                                        до подписания.
+                                    </li>
+
+                                    <li><strong>Есть интерес к продукту (ЕИ)</strong><br>
+                                        Для «горячих» лидов, которые планируют оплатить. Обязателен шаблон первого
+                                        касания и комментарий. Задача — на следующий день или по договоренности.
+                                        Максимум между задачами — 3 дня.
+                                    </li>
+
+                                    <li><strong>Теплый лид</strong><br>
+                                        Клиент намерен учиться, но сомневается/откладывает решение. Шаблон и комментарий
+                                        обязательны. Задача — в течение 2–3 дней.
+                                    </li>
+
+                                    <li><strong>Записан на диагностику / Диагностика не состоялась</strong><br>
+                                        Используется отделом диагностики/колл-центром. Обязателен шаблон передачи на
+                                        диагностику и причина отмены, задачи ставятся ежедневно.
+                                    </li>
+
+                                    <li><strong>Холодный лид</strong><br>
+                                        Клиент отказался без объяснений или не может оплатить. Обязателен комментарий и
+                                        поле «Причина не покупки сейчас». Задача — в течение месяца.
+                                    </li>
+
+                                    <li><strong>Холодный лид: прогрев</strong><br>
+                                        Для лояльных клиентов, требующих прогрева через мероприятия/коммуникации.
+                                        Обязателен план прогрева и шаблон. Задача — в течение недели.
+                                    </li>
+
+                                    <li><strong>Хейт / Категорический отказ</strong><br>
+                                        Клиент отказался в грубой форме. Обязателен комментарий с причинами недовольства
+                                        и поле «Причина не покупки сейчас». Задача — в течение месяца.
+                                    </li>
+
+                                    <li><strong>Отказ по всем банкам</strong><br>
+                                        Менеджер фиксирует отказы по банкам, предлагает даунсейл на пакет дешевле и
+                                        ставит задачу через 2 дня или по договоренности. Обязательное поле «Причина не
+                                        покупки сейчас».
+                                    </li>
+
+                                    <li><strong>Ушел в НДЗ</strong><br>
+                                        Клиент перестал выходить на контакт после продающих касаний. Обязательно
+                                        сообщение в WA и шаблон первого касания. Задача — ежедневно; после 6 попыток
+                                        интервал увеличивается и перевод в «холодный лид: прогрев».
+                                    </li>
+
+                                    <li><strong>Не дозвонились / НДЗ 6</strong><br>
+                                        Статусы для случаев, когда не удалось связаться. НДЗ 6 — после 6 попыток; задачи
+                                        каждые 5–7 дней. Через месяц — задача на руководителя (ЗИН) при минимуме 10
+                                        попыток.
+                                    </li>
+
+                                    <li><strong>Воронка стажеров</strong><br>
+                                        Для работы стажеров и формирования базы. В каждой сделке обязана быть задача.
+                                    </li>
+
+                                    <li><strong>ЗИН</strong><br>
+                                        Закрытие дублей/тестов и принятых руководителем причин: дубль, тест, нет
+                                        контактов, не говорит по-русски и т.п. Обязательное поле «причина отказа».
+                                    </li>
+                                </ol>
+
+                                <h4>Дополнительные статусы</h4>
+                                <p>Записан на диагностику, диагностика не состоялась, бампы ОД — используются только
+                                    отделом диагностики и колл-центром. В работе, UP-sale, неудача — используются только
+                                    для передачи клиента в премиальную воронку с подробным комментарием.</p>
+                            </div>
+                        </article>
+
+                        <!-- Плейсхолдеры для остальных документов (будут заменены/добавлены при интеграции других текстов) -->
+                        <article class="page hidden bg-white p-8 rounded-3xl shadow-lg" data-index="1" id="page-1">
+                            <h3 class="text-lg font-semibold">Документ 2 — заглушка</h3>
+                            <p class="text-slate-500">Здесь будет текст второго документа.</p>
+                        </article>
+                        <article class="page hidden bg-white p-8 rounded-3xl shadow-lg" data-index="2" id="page-2">
+                            <h3 class="text-lg font-semibold">Документ 3 — заглушка</h3>
+                        </article>
+                        <!-- ... можно добавить до page-11 -->
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="bg-white shadow-inner mt-8">
+            <div class="max-w-6xl mx-auto px-6 py-4 text-sm text-slate-500 text-center">&copy; 2025 Ваша Компания</div>
+        </footer>
+    </div>
+
+    <script>
+        // Простая логика навигации и анимации страниц
+        const totalDocs = 12;
+        const navList = document.getElementById('navList');
+        const template = document.getElementById('navCardTemplate');
+        const pagesWrap = document.getElementById('pagesWrap');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const search = document.getElementById('search');
+
+        // Создать карточки навигации (12)
+        for (let i = 0; i < totalDocs; i++) {
+            const clone = template.content.cloneNode(true);
+            const btn = clone.querySelector('button');
+            btn.dataset.index = i;
+            btn.querySelector('div.w-10').textContent = (i + 1);
+            btn.querySelector('.font-semibold').textContent = `Документ ${i + 1}`;
+            btn.querySelector('.text-xs').textContent = i === 0 ? 'Регламент AMO CRM' : 'Заглушка';
+            if (i === 0) btn.classList.add('active');
+            btn.addEventListener('click', () => showPage(i, true));
+            navList.appendChild(btn);
+        }
+
+        let current = 0;
+        function showPage(index, focusNav = false) {
+            if (index === current) return;
+            const from = pagesWrap.querySelector(`[data-index="${current}"]`);
+            const to = pagesWrap.querySelector(`[data-index="${index}"]`);
+
+            // неподгруженные страницы — показать заглушку
+            if (!to) {
+                // если страница не существует, можно динамически загрузить контент позже
+                return;
+            }
+
+            // Animate out current
+            from.classList.add('page-exit');
+            requestAnimationFrame(() => {
+                from.classList.add('page-exit-active');
+            });
+
+            // Prepare target
+            to.classList.remove('hidden');
+            to.classList.add('page-enter');
+            requestAnimationFrame(() => {
+                to.classList.add('page-enter-active');
+            });
+
+            // Убрать старую после анимации
+            setTimeout(() => {
+                from.classList.remove('page-exit', 'page-exit-active');
+                if (from !== to) from.classList.add('hidden');
+            }, 380);
+
+            // Очистить enter-классы после анимации
+            setTimeout(() => {
+                to.classList.remove('page-enter', 'page-enter-active');
+            }, 480);
+
+            // Обновить активную карточку
+            const prevCard = navList.querySelector('.nav-card.active');
+            if (prevCard) prevCard.classList.remove('active');
+            const newCard = navList.querySelector(`.nav-card[data-index="${index}"]`);
+            if (newCard) newCard.classList.add('active');
+
+            current = index;
+            if (focusNav && newCard) newCard.scrollIntoView({ block: 'nearest' });
+        }
+
+        prevBtn.addEventListener('click', () => showPage(Math.max(0, current - 1), true));
+        nextBtn.addEventListener('click', () => showPage(Math.min(totalDocs - 1, current + 1), true));
+
+        // Поиск по тексту — выделяет карточки с совпадением (по заголовку/описанию)
+        search.addEventListener('input', (e) => {
+            const q = e.target.value.trim().toLowerCase();
+            document.querySelectorAll('#navList .nav-card').forEach(btn => {
+                const title = btn.querySelector('.font-semibold').textContent.toLowerCase();
+                const desc = btn.querySelector('.text-xs').textContent.toLowerCase();
+                if (!q || title.includes(q) || desc.includes(q)) {
+                    btn.classList.remove('hidden');
+                } else {
+                    btn.classList.add('hidden');
+                }
+            });
+        });
+
+        // Клавиши влево/вправо
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft') prevBtn.click();
+            if (e.key === 'ArrowRight') nextBtn.click();
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Категории времени</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes rise { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: translateY(0) } }
+    .animate-rise { animation: rise 420ms cubic-bezier(.2,.9,.3,1) both }
+    .chip { min-width: 220px }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-sky-900 via-slate-900 to-slate-800 text-slate-100 font-sans">
+  <main class="max-w-5xl mx-auto p-8 lg:p-12">
+    <header class="flex items-center justify-between mb-8">
+      <div>
+        <h1 class="text-3xl font-bold">Категории времени</h1>
+        <p class="text-sm text-slate-300 mt-1">Варианты категорий для планирования рабочего времени. Добавляйте свои категории по необходимости.</p>
+      </div>
+      <div class="text-sm text-slate-400">Слайд 5 из 12</div>
+    </header>
+
+    <section class="bg-white/5 rounded-3xl p-6 lg:p-8 shadow-xl border border-slate-700/30">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+        <div class="chip p-4 rounded-2xl bg-slate-800/60 border border-slate-700/30 animate-rise">
+          <div class="font-semibold">Продажа новому клиенту</div>
+          <div class="text-xs text-slate-300 mt-1">Привлечение и первичное закрытие продаж.</div>
+        </div>
+
+        <div class="chip p-4 rounded-2xl bg-slate-800/60 border border-slate-700/30 animate-rise" style="animation-delay:40ms">
+          <div class="font-semibold">Продажа текущему клиенту</div>
+          <div class="text-xs text-slate-300 mt-1">Апсейлы, кросс-продажи и повторные заказы.</div>
+        </div>
+
+        <div class="chip p-4 rounded-2xl bg-slate-800/60 border border-slate-700/30 animate-rise" style="animation-delay:80ms">
+          <div class="font-semibold">Подготовка документов/коммерческих предложений для нового клиента</div>
+          <div class="text-xs text-slate-300 mt-1">Согласование условий, расчёты и персонализация предложения.</div>
+        </div>
+
+        <div class="chip p-4 rounded-2xl bg-slate-800/60 border border-slate-700/30 animate-rise" style="animation-delay:120ms">
+          <div class="font-semibold">Подготовка документов/коммерческих предложений для текущего клиента</div>
+          <div class="text-xs text-slate-300 mt-1">Обновление условий, доп. услуги и спецификации.</div>
+        </div>
+
+        <div class="chip p-4 rounded-2xl bg-slate-800/60 border border-slate-700/30 animate-rise" style="animation-delay:160ms">
+          <div class="font-semibold">Работа с отчетами</div>
+          <div class="text-xs text-slate-300 mt-1">Аналитика, контроль KPI и передача данных руководству.</div>
+        </div>
+
+        <div class="chip p-4 rounded-2xl bg-slate-800/60 border border-slate-700/30 animate-rise" style="animation-delay:200ms">
+          <div class="font-semibold">Планерки/совещания</div>
+          <div class="text-xs text-slate-300 mt-1">Синхронизация команды и обсуждение задач.</div>
+        </div>
+
+        <div class="chip p-4 rounded-2xl bg-slate-800/60 border border-slate-700/30 animate-rise" style="animation-delay:240ms">
+          <div class="font-semibold">Заполнение CRM</div>
+          <div class="text-xs text-slate-300 mt-1">Актуализация статусов, задач и примечаний по сделкам.</div>
+        </div>
+
+        <div class="chip p-4 rounded-2xl bg-slate-800/60 border border-slate-700/30 animate-rise" style="animation-delay:280ms">
+          <div class="font-semibold">Дорога на встречу</div>
+          <div class="text-xs text-slate-300 mt-1">Время в пути, логистика и подготовка к встрече.</div>
+        </div>
+
+        <div class="chip p-4 rounded-2xl bg-slate-800/60 border border-slate-700/30 animate-rise" style="animation-delay:320ms">
+          <div class="font-semibold">Решение вопросов для клиента после продажи</div>
+          <div class="text-xs text-slate-300 mt-1">Поддержка, рекламации и сопровождение услуг.</div>
+        </div>
+
+        <div class="chip p-4 rounded-2xl bg-slate-800/60 border border-slate-700/30 animate-rise" style="animation-delay:360ms">
+          <div class="font-semibold">Подготовка договоров, счетов до продажи</div>
+          <div class="text-xs text-slate-300 mt-1">Формирование юридических и финансовых документов.</div>
+        </div>
+
+        <div class="chip p-4 rounded-2xl bg-slate-800/60 border border-slate-700/30 animate-rise" style="animation-delay:400ms">
+          <div class="font-semibold">Проведение презентации и встреч с клиентами</div>
+          <div class="text-xs text-slate-300 mt-1">Демонстрация продукта и переговоры.</div>
+        </div>
+
+        <div class="chip p-4 rounded-2xl bg-slate-800/60 border border-slate-700/30 animate-rise" style="animation-delay:440ms">
+          <div class="font-semibold">Обучение</div>
+          <div class="text-xs text-slate-300 mt-1">Внутренние тренинги и развитие сотрудников.</div>
+        </div>
+
+        <div class="chip p-4 rounded-2xl bg-slate-800/60 border border-slate-700/30 animate-rise" style="animation-delay:480ms">
+          <div class="font-semibold">Перерыв</div>
+          <div class="text-xs text-slate-300 mt-1">Восстановление и краткие паузы в работе.</div>
+        </div>
+
+      </div>
+
+      <div class="mt-6 flex items-center justify-between">
+        <div class="text-sm text-slate-400">Можно добавить свою категорию через кнопку «Добавить».</div>
+        <div class="flex gap-2">
+          <button class="px-3 py-2 rounded-lg bg-slate-800/60 text-sm">Добавить</button>
+          <button class="px-3 py-2 rounded-lg bg-cyan-600 text-sm">Следующий →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

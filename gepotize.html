@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Гипотезы — Презентация</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom animations using Tailwind's utilities plus a tiny bit of CSS */
+    @keyframes floatUp {
+      0% { transform: translateY(18px); opacity: 0 }
+      60% { transform: translateY(-6px); opacity: 1 }
+      100% { transform: translateY(0); opacity: 1 }
+    }
+    .animate-float-up { animation: floatUp 700ms cubic-bezier(.2,.9,.3,1) both }
+
+    @keyframes fadeSlideLeft {
+      from { opacity: 0; transform: translateX(36px) }
+      to { opacity: 1; transform: translateX(0) }
+    }
+    .animate-fade-slide-left { animation: fadeSlideLeft 560ms ease-out both }
+
+    /* subtle backdrop blur for modern look */
+    .glass { background: rgba(255,255,255,0.6); backdrop-filter: blur(6px) }
+
+    /* small responsive tweaks */
+    @media (min-width: 1024px) {
+      .card-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-black-900 via-black-800 to-black-900 min-h-screen text-black-200 font-sans">
+  <main class="max-w-6xl mx-auto p-6 lg:p-12">
+
+    <!-- Top bar -->
+    <header class="flex items-center justify-between mb-8">
+      <div class="flex items-center gap-4">
+        <a href="https://t.me/Vladislov7" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 py-2 px-4 rounded-2xl bg-black-800/40 hover:bg-black-800/60 transition">
+          <svg class="w-6 h-6 text-cyan-400" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 2L11 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="text-sm font-medium">Telegram / Vladislov7</span>
+        </a>
+
+        <div class="ml-2">
+          <h1 class="text-xl lg:text-2xl font-semibold leading-tight">СФОРМУЛИРУЙТЕ ВОПРОС</h1>
+          <p class="text-xs text-black-300/80">НАПРИМЕР: <span class="font-medium">КАК СДЕЛАТЬ 1 МЛН РУБ В ДЕНЬ ВЫРУЧКИ?</span></p>
+        </div>
+      </div>
+
+      <div class="text-right">
+        <p class="text-xs text-black-400">Слайд 1 из 12</p>
+        <div class="mt-1 text-xs text-black-300">Атмосферная презентация — HTML + Tailwind</div>
+      </div>
+    </header>
+
+    <!-- Main card -->
+    <section class="glass rounded-3xl p-6 lg:p-10 shadow-2xl border border-black-700/30">
+      <div class="flex flex-col lg:flex-row gap-6">
+        <!-- Left column: prompt + actions -->
+        <div class="flex-1">
+          <div class="mb-4">
+            <h2 class="text-2xl font-bold">ГИПОТЕЗА</h2>
+            <p class="mt-1 text-sm text-black-300">Ниже — список гипотез/идей для тестирования. Каждая карточка — отдельная проверка. Расставьте приоритеты по Effort × Impact и начните с быстрых побед.</p>
+          </div>
+
+          <!-- Action chips -->
+          <div class="flex flex-wrap gap-3 mt-4">
+            <button class="px-3 py-1.5 rounded-full text-xs font-medium bg-cyan-600/20 border border-cyan-600/30 hover:scale-105 transition">Приоритизация</button>
+            <button class="px-3 py-1.5 rounded-full text-xs font-medium bg-emerald-600/20 border border-emerald-600/30 hover:scale-105 transition">A/B тест</button>
+            <button class="px-3 py-1.5 rounded-full text-xs font-medium bg-amber-500/20 border border-amber-500/30 hover:scale-105 transition">Быстрый рост</button>
+          </div>
+
+          <!-- Example question box -->
+          <div class="mt-6 p-4 rounded-2xl bg-black-800/60 border border-black-700/40 animate-fade-slide-left">
+            <label class="text-xs text-black-300">Сформулируйте вопрос для проверки</label>
+            <div class="mt-2 text-sm font-semibold">КАК СДЕЛАТЬ 1 МЛН РУБ В ДЕНЬ ВЫРУЧКИ?</div>
+          </div>
+
+        </div>
+
+        <!-- Right column: hypotheses list -->
+        <div class="w-full lg:w-1/2">
+          <div class="grid card-grid gap-4">
+            <!-- We'll render each hypothesis as a card -->
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">1</div>
+                <div>
+                  <div class="font-semibold">Нанять 3 менеджера</div>
+                  <div class="text-xs text-black-300 mt-1">Увеличение охвата входящих заявок и скорость обработки лидов.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:60ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">2</div>
+                <div>
+                  <div class="font-semibold">Внедрить чек-лист звонка</div>
+                  <div class="text-xs text-black-300 mt-1">Стандартизация разговоров повышает конверсию и упрощает обучение новых менеджеров.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:120ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">3</div>
+                <div>
+                  <div class="font-semibold">Поднять цены</div>
+                  <div class="text-xs text-black-300 mt-1">Провести анализ эластичности цены и протестировать повышение на части трафика.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:180ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">4</div>
+                <div>
+                  <div class="font-semibold">Нанять еще 2 таргетолога</div>
+                  <div class="text-xs text-black-300 mt-1">Увеличить экспертизу по медиа и масштабировать кампании.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:240ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">5</div>
+                <div>
+                  <div class="font-semibold">Нанять руководителя отдела продаж</div>
+                  <div class="text-xs text-black-300 mt-1">Фокус на процессах, мотивации и KPI команды.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:300ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">6</div>
+                <div>
+                  <div class="font-semibold">Внедрить ежедневный отчет</div>
+                  <div class="text-xs text-black-300 mt-1">Быстрая реакция на отклонения от целевых показателей.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:360ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">7</div>
+                <div>
+                  <div class="font-semibold">Добавить дорогой продукт</div>
+                  <div class="text-xs text-black-300 mt-1">Повысит средний чек и маржинальность при корректной упаковке.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:420ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">8</div>
+                <div>
+                  <div class="font-semibold">Добавить линейку сопутствующих товаров</div>
+                  <div class="text-xs text-black-300 mt-1">Увеличение LTV через кросс-продажи.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:480ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">9</div>
+                <div>
+                  <div class="font-semibold">Подключить рассрочку</div>
+                  <div class="text-xs text-black-300 mt-1">Снизит барьер входа и повысит продажи дорогостоящих товаров.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:540ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">10</div>
+                <div>
+                  <div class="font-semibold">Запустить гарантию</div>
+                  <div class="text-xs text-black-300 mt-1">Снижение возражений и рост доверия к продукту.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:600ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">11</div>
+                <div>
+                  <div class="font-semibold">Запустить воронку с марафоном</div>
+                  <div class="text-xs text-black-300 mt-1">Генерация лидов через образовательный контент и прогрев.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:660ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">12</div>
+                <div>
+                  <div class="font-semibold">Сделать распродажу</div>
+                  <div class="text-xs text-black-300 mt-1">Короткий всплеск объёма, полезно для очистки склада и привлечения новых клиентов.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:720ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">13</div>
+                <div>
+                  <div class="font-semibold">Запустить отдел Диагностик</div>
+                  <div class="text-xs text-black-300 mt-1">Профессиональная диагностика повышает конверсию и позволяет точнее рекомендовать продукт.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:780ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">14</div>
+                <div>
+                  <div class="font-semibold">Запустить отдел холодных звонков</div>
+                  <div class="text-xs text-black-300 mt-1">Активный выход на новые сегменты и доп. каналы лидагенерации.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:840ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">15</div>
+                <div>
+                  <div class="font-semibold">Прослушивать звонки</div>
+                  <div class="text-xs text-black-300 mt-1">Контроль качества и обучение на реальных примерах.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:900ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">16</div>
+                <div>
+                  <div class="font-semibold">Изменить мотивацию</div>
+                  <div class="text-xs text-black-300 mt-1">Обновить систему бонусов для увеличения внимания к ключевым метрикам.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl glass border border-black-700/40 animate-float-up" style="animation-delay:960ms">
+              <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-300 font-semibold">17</div>
+                <div>
+                  <div class="font-semibold">Добавить бонус за конверсию</div>
+                  <div class="text-xs text-black-300 mt-1">Простая мотивация для роста эффективности каждого менеджера.</div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer navigation (placeholder) -->
+      <div class="mt-8 flex items-center justify-between flex-col gap-12">
+        <div class="flex items-center gap-2">
+          <button id="prevBtn" class="px-4 py-2 rounded-xl bg-black-800/50 border border-black-700/40 hover:scale-105 transition">← Предыдущий</button>
+          <button id="nextBtn" class="px-4 py-2 rounded-xl bg-cyan-600/60 border border-cyan-500/40 hover:scale-105 transition">Следующий →</button>
+        </div>
+
+        <div class="text-xs text-black-400">Нажмите «Следующий», чтобы перейти к следующему слайду (при сборке презентации — подключать каждый HTML-файл).</div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script>
+    // Lightweight UX: animate exit and simulate slide change via CSS classes
+    const nextBtn = document.getElementById('nextBtn');
+    const prevBtn = document.getElementById('prevBtn');
+    const mainCard = document.querySelector('section');
+
+    function animateOut(direction = 'left'){
+      mainCard.style.transition = 'transform 420ms cubic-bezier(.2,.9,.3,1), opacity 320ms';
+      mainCard.style.opacity = '0';
+      mainCard.style.transform = direction === 'left' ? 'translateX(-40px) scale(0.995)' : 'translateX(40px) scale(0.995)';
+      setTimeout(()=>{
+        // after animation — reset so user can view again; in assembled presentation you should load a new file here
+        mainCard.style.opacity = '';
+        mainCard.style.transform = '';
+      },500);
+    }
+
+    nextBtn.addEventListener('click', ()=> animateOut('left'));
+    prevBtn.addEventListener('click', ()=> animateOut('right'));
+  </script>
+</body>
+</html>

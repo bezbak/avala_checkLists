@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Товар 1 и Товар 2 — Презентация</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(12px) scale(.995) }
+      to { opacity: 1; transform: translateY(0) scale(1) }
+    }
+    .animate-pop { animation: popIn 420ms cubic-bezier(.2,.9,.3,1) both }
+    .glass { background: rgba(255,255,255,0.7); backdrop-filter: blur(6px) }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-black-900 via-black-800 to-black-950 text-black-100 font-sans">
+  <main class="max-w-5xl mx-auto p-8 lg:p-12">
+    <header class="flex items-center justify-between mb-8">
+      <div>
+        <h1 class="text-3xl lg:text-4xl font-bold">Предложение: Товар 1 и Товар 2</h1>
+        <p class="text-sm text-black-300 mt-1">«Вы говорили, что для вас важно... Именно поэтому я предлагаю вам рассмотреть несколько вариантов»</p>
+      </div>
+      <div class="text-sm text-black-400">Слайд 3 из 12</div>
+    </header>
+
+    <section class="glass rounded-2xl p-6 shadow-xl border border-black-700/30 animate-pop">
+      <div class="grid lg:grid-cols-2 gap-6">
+        <!-- Left: explanation / template -->
+        <div class="space-y-4">
+          <div class="text-sm text-black-300">Структура продающего разговора (шаблон):</div>
+          <div class="bg-black-800/60 p-4 rounded-xl">
+            <div class="text-sm leading-relaxed">"Вы говорили, что для вас важно.......<br>Именно поэтому я предлагаю вам рассмотреть несколько вариантов: <b>Товар 1</b> и <b>Товар 2</b>, сейчас расскажу детальнее. Смотрите"</div>
+          </div>
+
+          <div class="mt-2 text-sm text-black-300">Связки для перехода к выгоде:</div>
+          <div class="flex gap-2 flex-wrap">
+            <span class="px-3 py-1 rounded-full bg-cyan-600/20 border border-cyan-600/30 text-xs">именно поэтому Вы сможете</span>
+            <span class="px-3 py-1 rounded-full bg-emerald-600/20 border border-emerald-600/30 text-xs">благодаря этому Вы получите</span>
+            <span class="px-3 py-1 rounded-full bg-amber-500/20 border border-amber-500/30 text-xs">поэтому Вы сможете</span>
+          </div>
+
+          <div class="mt-4 text-sm text-black-300">Вопрос для закрытия выбора цвета:</div>
+          <div class="mt-2">
+            <div class="inline-flex gap-2">
+              <button class="px-4 py-2 rounded-xl bg-cyan-600 hover:scale-105 transition">Бежевый</button>
+              <button class="px-4 py-2 rounded-xl bg-black-800 hover:scale-105 transition">Чёрный</button>
+              <button class="px-4 py-2 rounded-xl bg-white text-black-900 hover:scale-105 transition">Белый</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: properties table -->
+        <div>
+          <div class="text-sm text-black-300 mb-3">Характеристики — <span class="font-semibold">Преимущество → Это означает → Слова‑связка → Выгода</span></div>
+
+          <div class="grid gap-3">
+
+            <div class="p-4 rounded-xl bg-gradient-to-r from-black-800/60 to-black-800/40 border border-black-700/30">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center font-semibold">✓</div>
+                <div>
+                  <div class="font-semibold">Сделан из прочного дерева</div>
+                  <div class="text-xs text-black-300 mt-1">Преимущество: Это означает, что он прослужит вам <b>10 лет</b>.</div>
+                  <div class="text-xs text-black-300 mt-2"><i>Слова‑связка:</i> <b>Благодаря чему Вы</b> — <span class="font-medium">абсолютно забудете про хлопоты с выбором новой мебели</span>.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-gradient-to-r from-black-800/60 to-black-800/40 border border-black-700/30">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-emerald-500/10 flex items-center justify-center font-semibold">❤</div>
+                <div>
+                  <div class="font-semibold">Обивка из кожи</div>
+                  <div class="text-xs text-black-300 mt-1">Преимущество: Он очень приятный и комфортный.</div>
+                  <div class="text-xs text-black-300 mt-2"><i>Слова‑связка:</i> <b>Поэтому вы сможете</b> — <span class="font-medium">насладиться отдыхом и расслабиться после работы вместе с семьёй</span>.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-gradient-to-r from-black-800/60 to-black-800/40 border border-black-700/30">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-amber-500/10 flex items-center justify-center font-semibold">■</div>
+                <div>
+                  <div class="font-semibold">Три цветовых решения: бежевый, чёрный, белый</div>
+                  <div class="text-xs text-black-300 mt-1">Преимущество: Классические цвета.</div>
+                  <div class="text-xs text-black-300 mt-2"><i>Слова‑связка:</i> <b>Именно поэтому вы сможете</b> — <span class="font-medium">не переживать при переезде: мебель подойдёт под любые стены</span>.</div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="mt-6 text-sm text-black-300">— Вставляйте свои фразы в скрипт, тренируйте интонацию и задавайте вопрос о выборе цвета в конце.</div>
+        </div>
+      </div>
+
+      <footer class="mt-6 flex items-center justify-between">
+        <div class="text-xs text-black-400">Нужна версия для распечатки или PDF?</div>
+        <div class="flex gap-2">
+          <button class="px-3 py-1.5 rounded-md bg-black-800/60 border border-black-700/30 text-xs">Печать</button>
+          <button class="px-3 py-1.5 rounded-md bg-cyan-600 text-xs">Следующий слайд →</button>
+        </div>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>

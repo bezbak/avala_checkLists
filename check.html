@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Чек-лист Базовый</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-card { animation: fadeInUp 0.5s cubic-bezier(.2,.8,.3,1) both; }
+    .glass { background: rgba(255,255,255,0.08); backdrop-filter: blur(6px); }
+  </style>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-950 text-slate-100 font-sans">
+  <main class="max-w-6xl mx-auto p-8 lg:p-12">
+    
+    <header class="mb-10">
+      <h1 class="text-3xl lg:text-4xl font-bold">Чек-лист БАЗОВЫЙ</h1>
+      <p class="text-sm text-slate-300 mt-2">Оценочный лист по этапам продаж</p>
+    </header>
+
+    <!-- ФИО и Дата -->
+    <section class="glass rounded-2xl p-6 shadow-xl border border-slate-700/30 animate-card mb-10">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
+        <div>
+          <span class="text-slate-300">Фамилия И.О. _______________________________</span>
+        </div>
+        <div>
+          <span class="text-slate-300">Дата _______________________________</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Таблица -->
+    <section class="glass rounded-2xl p-6 shadow-xl border border-slate-700/30 animate-card">
+      <div class="overflow-x-auto">
+        <table class="w-full border-collapse text-sm min-w-[900px]">
+          <thead>
+            <tr class="bg-slate-800/60 text-left">
+              <th class="p-3 border border-slate-700/50 w-12">№</th>
+              <th class="p-3 border border-slate-700/50 w-64">Этапы</th>
+              <th class="p-3 border border-slate-700/50 w-20">Отметка</th>
+              <th class="p-3 border border-slate-700/50">Комментарии</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <!-- БЛОК 1 -->
+            <tr class="bg-slate-700/30 font-semibold">
+              <td class="p-3 border border-slate-700/50">1</td>
+              <td class="p-3 border border-slate-700/50">Установление контакта</td>
+              <td class="p-3 border border-slate-700/50"></td>
+              <td class="p-3 border border-slate-700/50"></td>
+            </tr>
+
+            <tr><td class="p-3 border"> </td><td class="p-3 border">Установил зрительный контакт и поддерживает его</td><td class="p-3 border">1</td><td class="p-3 border">Не спросила имя, не использует имя в течении разговора</td></tr>
+            <tr><td class="p-3 border"></td><td class="p-3 border">Приветствие с улыбкой / позитивен</td><td class="p-3 border">1</td><td class="p-3 border"></td></tr>
+            <tr><td class="p-3 border"></td><td class="p-3 border">Представляется и узнает имя клиента</td><td class="p-3 border">1</td><td class="p-3 border"></td></tr>
+            <tr><td class="p-3 border"></td><td class="p-3 border">Использует имя клиента в течении разговора</td><td class="p-3 border">0</td><td class="p-3 border"></td></tr>
+            <tr><td class="p-3 border"></td><td class="p-3 border">Уточнил цель обращения клиента</td><td class="p-3 border">1</td><td class="p-3 border"></td></tr>
+
+            <tr class="bg-slate-700/30 font-semibold">
+              <td class="p-3 border"> </td><td class="p-3 border">Итог. Блок 1</td><td class="p-3 border">4</td><td class="p-3 border">80%</td>
+            </tr>
+
+            <!-- БЛОК 2 -->
+            <tr class="bg-slate-700/30 font-semibold mt-4">
+              <td class="p-3 border">2</td>
+              <td class="p-3 border">Выявление потребностей</td>
+              <td class="p-3 border"></td>
+              <td class="p-3 border"></td>
+            </tr>
+
+            <tr><td class="p-3 border"></td><td class="p-3 border">Сделал аргументированный переход, почему нужно задать вопросы</td><td class="p-3 border">1</td><td class="p-3 border">Очень хорошо углубляет вопросы и подводит к тому, что продукт клиенту нужен</td></tr>
+
+            <tr><td class="p-3 border"></td><td class="p-3 border">Уточнил, что важно клиенту, какие цели и задачи хочет решить</td><td class="p-3 border">1</td><td class="p-3 border"></td></tr>
+
+            <tr><td class="p-3 border"></td><td class="p-3 border">Задал вопросы, чтобы понять подходящий товар</td><td class="p-3 border">1</td><td class="p-3 border"></td></tr>
+
+            <tr><td class="p-3 border"></td><td class="p-3 border">Уточнял, подходит ли клиент под продукт</td><td class="p-3 border">1</td><td class="p-3 border"></td></tr>
+
+            <tr class="bg-slate-700/30 font-semibold">
+              <td class="p-3 border"></td><td class="p-3 border">Итог. Блок 2</td><td class="p-3 border">4</td><td class="p-3 border">100%</td>
+            </tr>
+
+            <!-- БЛОК 3 -->
+            <tr class="bg-slate-700/30 font-semibold mt-4">
+              <td class="p-3 border">3</td>
+              <td class="p-3 border">Презентация продукта</td>
+              <td class="p-3 border"></td>
+              <td class="p-3 border"></td>
+            </tr>
+
+            <tr><td class="p-3 border"></td><td class="p-3 border">Озвучил выгоды</td><td class="p-3 border">1</td><td class="p-3 border">Когда уходит в презентацию — монолог. Нужно играть в теннис с клиентом: «Что думаете?», «Вам бы помогло?»</td></tr>
+
+            <tr><td class="p-3 border"></td><td class="p-3 border">Четко объяснил, как товар решает задачи клиента</td><td class="p-3 border">1</td><td class="p-3 border"></td></tr>
+
+            <tr class="bg-slate-700/30 font-semibold">
+              <td class="p-3 border"></td><td class="p-3 border">Итог. Блок 3</td><td class="p-3 border">2</td><td class="p-3 border">100%</td>
+            </tr>
+
+            <!-- БЛОК 4 -->
+            <tr class="bg-slate-700/30 font-semibold mt-4">
+              <td class="p-3 border">4</td>
+              <td class="p-3 border">Работа с вопросами и возражениями</td>
+              <td class="p-3 border"></td>
+              <td class="p-3 border"></td>
+            </tr>
+
+            <tr><td class="p-3 border"></td><td class="p-3 border">Отвечает на вопросы, не перебивает</td><td class="p-3 border">1</td><td class="p-3 border">Много говорите — нужно, чтобы клиент тоже говорил!</td></tr>
+
+            <tr><td class="p-3 border"></td><td class="p-3 border">Использует прием «Амортизация»</td><td class="p-3 border">1</td><td class="p-3 border"></td></tr>
+
+            <tr><td class="p-3 border"></td><td class="p-3 border">Использует убедительную аргументацию</td><td class="p-3 border">1</td><td class="p-3 border"></td></tr>
+
+            <tr><td class="p-3 border"></td><td class="p-3 border">Использует способы завершения возражений</td><td class="p-3 border">0.5</td><td class="p-3 border"></td></tr>
+
+            <tr class="bg-slate-700/30 font-semibold">
+              <td class="p-3 border"></td><td class="p-3 border">Итог. Блок 4</td><td class="p-3 border">3.5</td><td class="p-3 border">70%</td>
+            </tr>
+
+            <!-- БЛОК 5 -->
+            <tr class="bg-slate-700/30 font-semibold mt-4">
+              <td class="p-3 border">5</td>
+              <td class="p-3 border">Завершение</td>
+              <td class="p-3 border"></td>
+              <td class="p-3 border"></td>
+            </tr>
+
+            <tr><td class="p-3 border"></td><td class="p-3 border">Сделал попытку продажи</td><td class="p-3 border">1</td><td class="p-3 border"></td></tr>
+
+            <tr><td class="p-3 border"></td><td class="p-3 border">Аргументация купить сейчас</td><td class="p-3 border">0.5</td><td class="p-3 border"></td></tr>
+
+            <tr><td class="p-3 border"></td><td class="p-3 border">Продал основной продукт</td><td class="p-3 border">1</td><td class="p-3 border"></td></tr>
+
+            <tr><td class="p-3 border"></td><td class="p-3 border">Продал дополнительный продукт</td><td class="p-3 border">0</td><td class="p-3 border"></td></tr>
+
+            <tr><td class="p-3 border"></td><td class="p-3 border">Вежливо завершил диалог</td><td class="p-3 border">1</td><td class="p-3 border"></td></tr>
+
+            <tr class="bg-slate-700/30 font-semibold">
+              <td class="p-3 border"></td><td class="p-3 border">Итог. Блок 5</td><td class="p-3 border">3.5</td><td class="p-3 border">70%</td>
+            </tr>
+
+            <!-- ИТОГО -->
+            <tr class="bg-slate-800/60 font-bold">
+              <td class="p-3 border"></td><td class="p-3 border">Всего</td><td class="p-3 border">17</td><td class="p-3 border">81%</td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ФИО эксперта -->
+    <section class="glass rounded-2xl p-6 shadow-xl border border-slate-700/30 animate-card mt-10">
+      <p class="text-sm text-slate-300">Фамилия И.О. эксперта ____________________________________  Подпись __________________</p>
+    </section>
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Как построить эффективный отдел продаж</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-card {
+      animation: fadeInUp 0.45s cubic-bezier(.2, .8, .3, 1) both;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(6px);
+    }
+
+    /* небольшой стиль для меток */
+    .tag {
+      font-size: .75rem;
+      padding: .25rem .5rem;
+      border-radius: .5rem;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-950 text-slate-100 font-sans">
+  <main class="max-w-6xl mx-auto p-8 lg:p-12 space-y-8">
+
+    <header class="flex items-start justify-between gap-6">
+      <div>
+        <h1 class="text-3xl lg:text-4xl font-bold">КАК ПОСТРОИТЬ ЭФФЕКТИВНЫЙ ОТДЕЛ ПРОДАЖ?</h1>
+        <p class="text-slate-400 mt-1">Пошаговый гид по найму РОПа/МОПа, процессам, мотивации и автоматизации</p>
+      </div>
+      <div class="text-sm text-slate-400">Автор: Владислав </div>
+    </header>
+
+    <!-- Навигация -->
+    <nav class="glass rounded-xl p-4 border border-slate-700/30 shadow-sm animate-card">
+      <ul class="flex gap-4 flex-wrap text-sm">
+        <li class="tag bg-cyan-700/20 text-cyan-300">Найм РОПа</li>
+        <li class="tag bg-yellow-700/20 text-yellow-300">Обработка заявок</li>
+        <li class="tag bg-emerald-700/20 text-emerald-300">Собеседование</li>
+        <li class="tag bg-violet-700/20 text-violet-300">KPI & Условия</li>
+        <li class="tag bg-pink-700/20 text-pink-300">Задачи</li>
+        <li class="tag bg-slate-700/20 text-slate-300">CRM & Автоматизация</li>
+      </ul>
+    </nav>
+
+    <!-- Section: Найм РОПа -->
+    <section class="glass rounded-2xl p-6 shadow-xl border border-slate-700/30 animate-card">
+      <h2 class="text-2xl font-semibold mb-4">Найм РОПа (Руководителя Отдела Продаж)</h2>
+
+      <div class="space-y-4 text-slate-300">
+        <p class="leading-relaxed">Ключевые вопросы при запуске найма РОПа: где размещать объявление, как вести приём
+          заявок, как проводить собеседование, на каких условиях договариваться, как выбирать кандидата и какие задачи
+          ставить в первые месяцы.</p>
+
+        <details class="bg-slate-800/30 rounded-lg p-4 border border-slate-700/30">
+          <summary class="cursor-pointer font-medium">1. Где выкладывать объявления и как оформлять оффер</summary>
+          <div class="mt-3 space-y-2 text-slate-300">
+            <p><strong>Площадки:</strong> HH.KG, таргет в Instagram, Telegram-каналы с вакансиями, внутренние
+              рекомендации. Хантинг у конкурентов — по ситуации (лучше аккуратно, можно попросить рекомендации).</p>
+
+            <p class="font-semibold">Оффер должен включать:</p>
+            <ul class="list-disc list-inside space-y-1">
+              <li>Короткий энергичный заголовок: кто вы и что ломаете в индустрии.</li>
+              <li>Локация и продукт (пример: недвижимость у озера Иссык-Куль).</li>
+              <li>Результаты компании (рост выручки, кейсы).</li>
+              <li>Условия: фикс + % от прибыли отдела, высокие бонусы за KPI.</li>
+              <li>Чёткое описание обязанностей и ожидаемых результатов.</li>
+              <li>Призыв к действию + способ оставить заявку.</li>
+            </ul>
+
+            <p class="text-amber-300 font-semibold">Совет: лучшее продвижение — видео-оффер. Короткое динамичное видео
+              от руководителя/команды даёт больший CTR.</p>
+          </div>
+        </details>
+
+        <details class="bg-slate-800/30 rounded-lg p-4 border border-slate-700/30">
+          <summary class="cursor-pointer font-medium">2. Сценарий видео-объявления (структура)</summary>
+          <div class="mt-3 space-y-2 text-slate-300">
+            <ol class="list-decimal list-inside space-y-1">
+              <li>Краткое представление: кто вы и зачем ищете РОПа.</li>
+              <li>Кратко о росте и возможностях: «увеличили выручку в X раз».</li>
+              <li>Чего ожидаете от РОПа — ключевые задачи и KPI.</li>
+              <li>Условия и пример дохода (диапазон KGS или валюта).</li>
+              <li>Призыв: «Если ты тот, кто готов строить — оставь заявку».</li>
+            </ol>
+            <p class="text-slate-400">Примерная фраза в видео: «Мы ищем амбициозного РОПа, который хочет рубить большие
+              деньги и выстраивать сильную команду».</p>
+          </div>
+        </details>
+
+        <details class="bg-slate-800/30 rounded-lg p-4 border border-slate-700/30">
+          <summary class="cursor-pointer font-medium">3. Обработка заявок — быстрый шаблон</summary>
+          <div class="mt-3 space-y-2 text-slate-300">
+            <p>Ответ желательно в первые минуты. Шаблон начального сообщения:</p>
+            <pre class="bg-slate-900/40 p-3 rounded text-sm text-slate-200 word-break"
+              style="height: 100%;text-wrap:auto;">Здравствуйте! Спасибо за интерес к вакансии. Мы — компания по продаже недвижимости у Иссык-Куля. Условия: доход 40,000–140,000 сом; график 5/2 (10:00–19:00 или 12:00–21:00). Вам актуально?</pre>
+            <p>Дальше — короткая анкета: имя, возраст, где работал(а). После анкеты — звонок для первой беседы.</p>
+          </div>
+        </details>
+
+        <details class="bg-slate-800/30 rounded-lg p-4 border border-slate-700/30">
+          <summary class="cursor-pointer font-medium">4. Скрипт первичного звонка (пример)</summary>
+          <div class="mt-3 space-y-2 text-slate-300">
+            <p><strong>Интервьюер (пример — Владислав):</strong> «Здравствуйте, меня зовут Владислав, вы оставляли
+              заявку на вакансию РОПа, правильно?»</p>
+            <p>Дальше вопросы: где работали раньше, как организовывали команду, какие результаты, чем гордитесь, как
+              мотивировали и какие инструменты использовали.</p>
+            <p class="text-slate-400">Задача звонка — понять fit и назначить основное собеседование.</p>
+          </div>
+        </details>
+
+        <p class="text-slate-300 font-semibold">Важно: цель — провести минимум 20 собеседований. Для этого нужно
+          ~150-200 заявок (реальная конверсия от отклика к собеседованию).</p>
+      </div>
+    </section>
+
+    <!-- Section: Собеседование -->
+    <section class="glass rounded-2xl p-6 shadow-xl border border-slate-700/30 animate-card">
+      <h2 class="text-2xl font-semibold mb-4">Как проводить собеседование: чек-лист и вопросы</h2>
+
+      <div class="space-y-4 text-slate-300">
+        <p class="leading-relaxed">Старайтесь расположить кандидата: энергия, улыбка, короткий презентационный блок о
+          компании (2–3 минуты).</p>
+
+        <details class="bg-slate-800/30 rounded-lg p-4 border border-slate-700/30">
+          <summary class="cursor-pointer font-medium">Этапы собеседования</summary>
+          <ol class="mt-3 list-decimal list-inside space-y-2">
+            <li>Короткое представление компании и вакансии.</li>
+            <li>Вопросы по опыту и KPI на прошлых местах.</li>
+            <li>Разбор реального кейса — попросить рассказать о конкретных результатах.</li>
+            <li>Оценка мотивации и управленческих качеств.</li>
+            <li>Финальные вопросы кандидата и договорённость о дальнейших шагах.</li>
+          </ol>
+        </details>
+
+        <details class="bg-slate-800/30 rounded-lg p-4 border border-slate-700/30">
+          <summary class="cursor-pointer font-medium">Чек-лист с вопросами</summary>
+          <div class="mt-3 space-y-2 text-slate-300">
+            <ul class="list-disc list-inside space-y-1">
+              <li>Какие были показатели на прошлом месте работы?</li>
+              <li>Как вы строите систему продаж с нуля?</li>
+              <li>Как контролируете выполнение планов?</li>
+              <li>Какие инструменты используете для найма и адаптации?</li>
+              <li>Как бы вы увеличили продажи на 50%?</li>
+            </ul>
+            <p class="text-slate-400">Тестовое задание — реальный кейс (например: «менеджеры сливают 50% лидов — что
+              делаете?»).</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Section: Условия, KPI и выбор -->
+    <section class="glass rounded-2xl p-6 shadow-xl border border-slate-700/30 animate-card">
+      <h2 class="text-2xl font-semibold mb-4">Условия и KPI — на каких условиях договариваться</h2>
+      <div class="space-y-3 text-slate-300">
+        <p><strong>Варианты оплаты:</strong></p>
+        <ul class="list-disc list-inside">
+          <li>Фиксированная ставка + % от прибыли отдела (стандарт).</li>
+          <li>Только % от продаж (для очень сильных кандидатов).</li>
+        </ul>
+
+        <p class="text-slate-400">Пример градации % от прибыли: при обороте 1 млн — 5%, при 5 млн — 7%, при 15 млн — 10%
+          (примерная логика — настраивается под вашу финансовую модель).</p>
+
+        <p class="font-semibold">Как выбрать лучшего кандидата</p>
+        <ul class="list-disc list-inside">
+          <li>Опыт: какие показатели и где достигались.</li>
+          <li>Навыки найма и адаптации команды.</li>
+          <li>Лидерские качества.</li>
+          <li>Понимание стратегии продаж и аналитики.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Section: Задачи для РОПа -->
+    <section class="glass rounded-2xl p-6 shadow-xl border border-slate-700/30 animate-card">
+      <h2 class="text-2xl font-semibold mb-4">Какие задачи поставить РОПу</h2>
+
+      <div class="grid gap-6 lg:grid-cols-2">
+        <div class="bg-slate-800/30 rounded-lg p-4 border border-slate-700/30 text-slate-300">
+          <h3 class="font-semibold mb-2">Задачи первого месяца</h3>
+          <ul class="list-disc list-inside space-y-1">
+            <li>Сделать самую первую продажу (lead by example).</li>
+            <li>Создать воронку найма, нанять и обучить менеджеров.</li>
+            <li>Протестировать адаптацию менеджеров, разработать чек-листы.</li>
+            <li>Внедрить CRM и базовую аналитику (если нет).</li>
+            <li>Написать регламенты по CRM-статусам.</li>
+            <li>Создать финансовый монитор сделки (таблица для отслеживания).</li>
+            <li>Внедрить рейтинг менеджеров и чек-листы по прозвонам.</li>
+            <li>Провести аудит текущего процесса продаж и команды.</li>
+          </ul>
+        </div>
+
+        <div class="bg-slate-800/30 rounded-lg p-4 border border-slate-700/30 text-slate-300">
+          <h3 class="font-semibold mb-2">Задачи на 3 месяца</h3>
+          <ul class="list-disc list-inside space-y-1">
+            <li>Повысить конверсию и средний чек.</li>
+            <li>Разработать систему контроля за менеджерами и отчётность.</li>
+            <li>Запустить регулярные планёрки и KPI-отчёты.</li>
+            <li>Вынести найм на постоянную систему (если нужно — ещё найм).</li>
+            <li>Ввести карту дня для менеджеров, SIP-телефонию, автодозвон.</li>
+            <li>Поднять старую базу и извлечь дополнительные продажи.</li>
+            <li>Внедрить инструмент для анализа разговоров (ОКК / AI).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Удержание и должностная инструкция -->
+    <section class="glass rounded-2xl p-6 shadow-xl border border-slate-700/30 animate-card">
+      <h2 class="text-2xl font-semibold mb-4">Как удержать РОПа и должностные инструкции</h2>
+
+      <div class="space-y-3 text-slate-300">
+        <h3 class="font-semibold">Ключевые принципы удержания</h3>
+        <ul class="list-disc list-inside">
+          <li>Прозрачные и выполнимые KPI.</li>
+          <li>Чёткие перспективы роста (например, коммерческий директор).</li>
+          <li>Баланс между автономией и контролем (не микроменеджить, но контролировать результат).</li>
+          <li>Бонусы за совместные цели.</li>
+        </ul>
+
+        <h3 class="font-semibold mt-3">Должностные обязанности РОПа</h3>
+        <ul class="list-disc list-inside">
+          <li>Управление и контроль работы отдела продаж.</li>
+          <li>Найм, обучение и мотивация менеджеров.</li>
+          <li>Разработка скриптов, регламентов, аналитики.</li>
+          <li>Контроль выполнения KPI и рост конверсий.</li>
+        </ul>
+
+        <h3 class="font-semibold mt-3">Ответственности</h3>
+        <ul class="list-disc list-inside">
+          <li>Выполнение плана продаж.</li>
+          <li>Развитие команды и удержание ключевых сотрудников.</li>
+          <li>Постоянное улучшение процессов и просчёт конверсий.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Section: Найм МОПа -->
+    <section class="glass rounded-2xl p-6 shadow-xl border border-slate-700/30 animate-card">
+      <h2 class="text-2xl font-semibold mb-4">Найм МОПа (менеджера по продажам)</h2>
+
+      <div class="space-y-4 text-slate-300">
+        <p><strong>Где искать:</strong> HH.ru, Rabota.kg, SuperJob, Telegram-каналы, Avito (раздел «Работа»), соцсети,
+          реферальная программа.</p>
+
+        <p class="font-semibold">Что писать в объявлении:</p>
+        <ul class="list-disc list-inside">
+          <li>Коротко о компании и продукте.</li>
+          <li>Обязанности и примерные KPI.</li>
+          <li>Условия: зарплата, график, бонусы, перспективы.</li>
+          <li>Требования и призыв к действию.</li>
+        </ul>
+
+        <p class="text-amber-300 font-semibold">Совет: таргетное видео для вакансии работает лучше — используйте
+          короткие динамичные ролики.</p>
+
+        <details class="bg-slate-800/30 rounded-lg p-4 border border-slate-700/30">
+          <summary class="cursor-pointer font-medium">Обработка заявок — этапы</summary>
+          <ol class="mt-3 list-decimal list-inside space-y-1">
+            <li>Просмотр резюме — выбираем тех, кто с опытом в продажах.</li>
+            <li>Отправка анкетирования (фильтр по ключевым навыкам).</li>
+            <li>Первая голосовая беседа (5–10 минут).</li>
+            <li>Приглашение на основное собеседование.</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <!-- Section: CRM и автоматизация -->
+    <section class="glass rounded-2xl p-6 shadow-xl border border-slate-700/30 animate-card">
+      <h2 class="text-2xl font-semibold mb-4">CRM, автоворонки и ИИ</h2>
+
+      <div class="space-y-4 text-slate-300">
+        <h3 class="font-semibold">Топ-3 CRM</h3>
+        <ul class="list-disc list-inside">
+          <li><strong>Битрикс24</strong> — мощная, для среднего и крупного бизнеса (много возможностей, сложнее в
+            настройке).</li>
+          <li><strong>AmoCRM</strong> — простая, удобная, отлично интегрируется с Instagram и WhatsApp.</li>
+          <li><strong>Sales-Bot</strong> — автоматизация, AI-функции и автоворонки (вариант для тех, кто хочет минимум
+            ручной работы).</li>
+        </ul>
+
+        <h3 class="font-semibold mt-3">Воронка продаж (пример)</h3>
+        <ol class="list-decimal list-inside">
+          <li>Лид → Первичный контакт</li>
+          <li>Первичный контакт → Презентация</li>
+          <li>Презентация → Обсуждение условий</li>
+          <li>Закрытие сделки</li>
+          <li>Дожим / Повторные продажи</li>
+        </ol>
+
+        <h3 class="font-semibold mt-3">Интеграции и инструменты</h3>
+        <ul class="list-disc list-inside">
+          <li>Chatapp / Wazzup — для интеграции WhatsApp/Instagram в CRM.</li>
+          <li>Albato / Make / Zapier — кастомные интеграции.</li>
+          <li>ИИ-обзвон и автоматический дожим (Neuro.net, Roistat Call и т.п.).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Section: Конверсии и аналитика -->
+    <section class="glass rounded-2xl p-6 shadow-xl border border-slate-700/30 animate-card">
+      <h2 class="text-2xl font-semibold mb-4">Просчёт конверсий и устранение узких мест</h2>
+
+      <div class="space-y-3 text-slate-300">
+        <p class="font-semibold">Как считать конверсию</p>
+        <p>Формула: <em>Конверсия (%) = (Число клиентов, перешедших на следующий этап / Число клиентов на предыдущем
+            этапе) × 100</em></p>
+
+        <p class="font-semibold">Какие конверсии считать:</p>
+        <ul class="list-disc list-inside">
+          <li>Лиды → Первичный контакт</li>
+          <li>Первичный контакт → Презентация</li>
+          <li>Презентация → Закрытие сделки</li>
+          <li>Повторные продажи</li>
+        </ul>
+
+        <p class="font-semibold mt-2">Как работать с узкими местами</p>
+        <ol class="list-decimal list-inside">
+          <li>Определить этап с самой низкой конверсией.</li>
+          <li>Внедрить конкретные гипотезы: улучшить первое сообщение, ускорить обработку (первые 5 минут), добавить
+            автодозвон или бота.</li>
+          <li>Тестировать (A/B), анализировать и масштабировать успешные решения.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Section: Анализ конкурентов и УТП -->
+    <section class="glass rounded-2xl p-6 shadow-xl border border-slate-700/30 animate-card">
+      <h2 class="text-2xl font-semibold mb-4">Анализ конкурентов и поиск УТП</h2>
+
+      <div class="space-y-3 text-slate-300">
+        <p class="font-semibold">Что анализировать:</p>
+        <ul class="list-disc list-inside">
+          <li>Оффер и позиционирование</li>
+          <li>Цены и акции</li>
+          <li>Скрипты и манера общения</li>
+          <li>Отзывы клиентов</li>
+          <li>Каналы привлечения и автоматизация</li>
+        </ul>
+
+        <p class="mt-2">Методы: звонок под видом клиента, оставление заявки, анализ рекламы и соцсетей, чтение отзывов.
+        </p>
+
+        <p class="font-semibold mt-2">Как формировать УТП</p>
+        <ol class="list-decimal list-inside">
+          <li>Выявить боли клиентов и слабые места конкурентов.</li>
+          <li>Предложить конкретное решение, закрывающее страх клиента.</li>
+          <li>Упаковать это в короткое сообщение — УТП.</li>
+        </ol>
+
+        <p class="text-emerald-300 font-semibold mt-2">Пример УТП:</p>
+        <p class="text-slate-200">«Хотите купить на Иссык-Куле, но боитесь скрытых платежей? У нас — прозрачная
+          фиксированная цена без доплат».</p>
+      </div>
+    </section>
+
+    <!-- Section: Скрипты продаж и мотивация -->
+    <section class="glass rounded-2xl p-6 shadow-xl border border-slate-700/30 animate-card">
+      <h2 class="text-2xl font-semibold mb-4">Как написать правильные скрипты продаж и мотивировать отдел</h2>
+
+      <div class="space-y-3 text-slate-300">
+        <h3 class="font-semibold">Алгоритм продаж (7 шагов)</h3>
+        <ol class="list-decimal list-inside">
+          <li>Приветствие (5–10 секунд)</li>
+          <li>Выявление потребностей (30 с — 2 мин)</li>
+          <li>Презентация (1–3 мин)</li>
+          <li>Работа с возражениями (30 с — 2 мин)</li>
+          <li>Закрытие сделки (1–2 мин)</li>
+          <li>Доп. продажи (upsell/cross-sell)</li>
+          <li>Закрепление клиента (лояльность/реферальная программа)</li>
+        </ol>
+
+        <h3 class="font-semibold mt-2">Пример готового скрипта</h3>
+        <pre class="bg-slate-900/40 p-3 rounded text-sm text-slate-200">1. Приветствие: "Добрый день, [Имя]! Меня зовут [Ваше имя], из [Компания]. Вам удобно сейчас говорить?" 
+2. Выявление: "Что для вас главное при выборе…?" 
+3. Презентация: "У нас есть решение — [оффер + выгода]" 
+4. Работа с возражениями: "Понимаю, многие так думали, но…" 
+5. Закрытие: "Давайте оформим – вам удобнее сейчас или позже?"</pre>
+
+        <h3 class="font-semibold mt-3">Система мотивации</h3>
+        <p>Баланс между дисциплиной и геймификацией:</p>
+        <ul class="list-disc list-inside">
+          <li>Штрафы за нарушения (мотивирующие, не карающие): опоздания, пропуск звонков, незаполнение CRM.</li>
+          <li>Еженедельные плюшки: лучший менеджер — премия 5000 KGS, сертификаты, пицца для команды при выполнении
+            плана.</li>
+          <li>Рейтинги и баллы за действия (геймификация): 1 балл за звонок, 5 — за встречу, 20 — за продажу.</li>
+          <li>Ежемесячные крупные призы: поездка, бонус, оплата обучения.</li>
+        </ul>
+
+        <h3 class="font-semibold mt-3">Как поддерживать энергию в отделе</h3>
+        <p>Практики: мини-разминки, прогулки во время звонков, фитнес, короткие челленджи в офисе, уважение к выходным.
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer / CTA -->
+    <footer class="text-center text-slate-400 mt-6">
+      <p>Нужна версия этого документа в PDF, PowerPoint или наполнить шаблоны (скрипты, вакансии, чек-листы)? Могу
+        сделать — напиши, что нужно экспортировать.</p>
+      <p class="mt-2 text-xs">Скопируй этот HTML в файл <code>how-to-build-sales-team.html</code> и открой в браузере.
+      </p>
+    </footer>
+
+  </main>
+</body>
+
+</html>
